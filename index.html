@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BarterCraft - Empowering Artisans Through Community Trading</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1 class="logo">🎨 BarterCraft</h1>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#marketplace" class="nav-link">Marketplace</a>
+                <a href="#community" class="nav-link">Community</a>
+                <a href="#workshops" class="nav-link">Workshops</a>
+                <a href="#profile" class="nav-link">Profile</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn--secondary" id="login-btn">Login</button>
+                <button class="btn btn--primary" id="register-btn">Join Community</button>
+                <button class="nav-toggle" id="nav-toggle">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">Empowering Artisans Through Community &amp; Collaboration</h2>
+                    <p class="hero-description">
+                        BarterCraft connects artisans who need raw materials with others willing to trade surplus supplies or handcrafted items. Build a thriving craft community through mutual aid, creativity, and sustainable exchange.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn btn--primary btn--lg" id="get-started-btn">Start Trading Today</button>
+                        <button class="btn btn--outline btn--lg" id="learn-more-btn">Learn More</button>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <h3 class="stat-number">2,847</h3>
+                        <p class="stat-label">Active Artisans</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number">1,293</h3>
+                        <p class="stat-label">Successful Trades</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number">5,621</h3>
+                        <p class="stat-label">Materials Available</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number">156</h3>
+                        <p class="stat-label">Cities Covered</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Opportunities -->
+        <section class="featured-section">
+            <div class="container">
+                <h2 class="section-title">Featured Barter Opportunities</h2>
+                <div class="featured-grid">
+                    <div class="barter-card">
+                        <div class="barter-header">
+                            <span class="barter-category">Textile &amp; Fabric</span>
+                            <span class="barter-type">Direct Barter</span>
+                        </div>
+                        <h3 class="barter-title">Organic Cotton Yarn for Natural Dyes</h3>
+                        <div class="barter-details">
+                            <div class="offering">
+                                <strong>Offering:</strong> 2kg premium organic cotton yarn
+                            </div>
+                            <div class="seeking">
+                                <strong>Seeking:</strong> Natural indigo and turmeric dyes
+                            </div>
+                        </div>
+                        <div class="artisan-info">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616c43f40cc?w=40&h=40&fit=crop&crop=face" alt="Priya Sharma" class="artisan-avatar">
+                            <div class="artisan-details">
+                                <span class="artisan-name">Priya Sharma</span>
+                                <span class="artisan-location">Jaipur, Rajasthan</span>
+                                <div class="rating">
+                                    <span class="stars">★★★★★</span>
+                                    <span class="rating-score">4.8 (23 trades)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary btn--full-width">Make Proposal</button>
+                    </div>
+
+                    <div class="barter-card">
+                        <div class="barter-header">
+                            <span class="barter-category">Pottery &amp; Ceramics</span>
+                            <span class="barter-type">Barter + Payment</span>
+                        </div>
+                        <h3 class="barter-title">Handcrafted Pottery Tools for Clay</h3>
+                        <div class="barter-details">
+                            <div class="offering">
+                                <strong>Offering:</strong> Set of 12 handmade pottery tools + ₹200
+                            </div>
+                            <div class="seeking">
+                                <strong>Seeking:</strong> 10kg earthenware clay
+                            </div>
+                        </div>
+                        <div class="artisan-info">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=40&h=40&fit=crop&crop=face" alt="Meera Patel" class="artisan-avatar">
+                            <div class="artisan-details">
+                                <span class="artisan-name">Meera Patel</span>
+                                <span class="artisan-location">Mumbai, Maharashtra</span>
+                                <div class="rating">
+                                    <span class="stars">★★★★☆</span>
+                                    <span class="rating-score">4.6 (18 trades)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary btn--full-width">Make Proposal</button>
+                    </div>
+
+                    <div class="barter-card">
+                        <div class="barter-header">
+                            <span class="barter-category">Woodworking</span>
+                            <span class="barter-type">Direct Barter</span>
+                        </div>
+                        <h3 class="barter-title">Teak Wood Offcuts for Carving Tools</h3>
+                        <div class="barter-details">
+                            <div class="offering">
+                                <strong>Offering:</strong> Premium teak wood offcuts (5kg)
+                            </div>
+                            <div class="seeking">
+                                <strong>Seeking:</strong> Fine carving chisels set
+                            </div>
+                        </div>
+                        <div class="artisan-info">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face" alt="Ravi Kumar" class="artisan-avatar">
+                            <div class="artisan-details">
+                                <span class="artisan-name">Ravi Kumar</span>
+                                <span class="artisan-location">Mysore, Karnataka</span>
+                                <div class="rating">
+                                    <span class="stars">★★★★★</span>
+                                    <span class="rating-score">4.9 (31 trades)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary btn--full-width">Make Proposal</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Material Categories -->
+        <section class="categories-section" id="marketplace">
+            <div class="container">
+                <h2 class="section-title">Browse by Craft Category</h2>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">🧶</div>
+                        <h3 class="category-name">Textile &amp; Fabric</h3>
+                        <p class="category-description">Cotton fabric, wool yarn, silk threads, natural dyes</p>
+                        <div class="category-stats">
+                            <span class="material-count">347 materials</span>
+                            <span class="artisan-count">89 artisans</span>
+                        </div>
+                        <button class="btn btn--outline">Browse Materials</button>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">🪵</div>
+                        <h3 class="category-name">Woodworking</h3>
+                        <p class="category-description">Hardwood planks, carving tools, stains, sandpaper</p>
+                        <div class="category-stats">
+                            <span class="material-count">256 materials</span>
+                            <span class="artisan-count">67 artisans</span>
+                        </div>
+                        <button class="btn btn--outline">Browse Materials</button>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">🔨</div>
+                        <h3 class="category-name">Metalworking</h3>
+                        <p class="category-description">Copper wire, silver sheets, steel rods, welding supplies</p>
+                        <div class="category-stats">
+                            <span class="material-count">189 materials</span>
+                            <span class="artisan-count">45 artisans</span>
+                        </div>
+                        <button class="btn btn--outline">Browse Materials</button>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">🏺</div>
+                        <h3 class="category-name">Pottery &amp; Ceramics</h3>
+                        <p class="category-description">Clay, glazes, pottery wheels, kiln bricks</p>
+                        <div class="category-stats">
+                            <span class="material-count">198 materials</span>
+                            <span class="artisan-count">52 artisans</span>
+                        </div>
+                        <button class="btn btn--outline">Browse Materials</button>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">💎</div>
+                        <h3 class="category-name">Jewelry Making</h3>
+                        <p class="category-description">Beads, wire, precious stones, clasps, pliers</p>
+                        <div class="category-stats">
+                            <span class="material-count">423 materials</span>
+                            <span class="artisan-count">134 artisans</span>
+                        </div>
+                        <button class="btn btn--outline">Browse Materials</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section class="community-section" id="community">
+            <div class="container">
+                <h2 class="section-title">Thriving Craft Communities</h2>
+                <div class="community-content">
+                    <div class="community-grid">
+                        <div class="community-card">
+                            <h3 class="community-name">Jaipur Textile Artisans</h3>
+                            <p class="community-description">Traditional weavers and textile artists sharing techniques and materials</p>
+                            <div class="community-stats">
+                                <span class="member-count">234 members</span>
+                                <span class="activity-level">Very Active</span>
+                            </div>
+                            <button class="btn btn--secondary">Join Community</button>
+                        </div>
+
+                        <div class="community-card">
+                            <h3 class="community-name">Bangalore Woodworkers Circle</h3>
+                            <p class="community-description">Modern and traditional woodworking enthusiasts</p>
+                            <div class="community-stats">
+                                <span class="member-count">189 members</span>
+                                <span class="activity-level">Active</span>
+                            </div>
+                            <button class="btn btn--secondary">Join Community</button>
+                        </div>
+
+                        <div class="community-card">
+                            <h3 class="community-name">Mumbai Jewelry Makers</h3>
+                            <p class="community-description">Contemporary and traditional jewelry artisans</p>
+                            <div class="community-stats">
+                                <span class="member-count">156 members</span>
+                                <span class="activity-level">Active</span>
+                            </div>
+                            <button class="btn btn--secondary">Join Community</button>
+                        </div>
+
+                        <div class="community-card">
+                            <h3 class="community-name">Delhi Pottery Community</h3>
+                            <p class="community-description">Clay artists exploring traditional and modern techniques</p>
+                            <div class="community-stats">
+                                <span class="member-count">98 members</span>
+                                <span class="activity-level">Growing</span>
+                            </div>
+                            <button class="btn btn--secondary">Join Community</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workshops Section -->
+        <section class="workshops-section" id="workshops">
+            <div class="container">
+                <h2 class="section-title">Upcoming Workshops &amp; Events</h2>
+                <div class="workshops-grid">
+                    <div class="workshop-card">
+                        <div class="workshop-date">
+                            <span class="day">15</span>
+                            <span class="month">MAR</span>
+                        </div>
+                        <div class="workshop-content">
+                            <h3 class="workshop-title">Natural Dye Workshop</h3>
+                            <p class="workshop-location">📍 Jaipur Community Center</p>
+                            <p class="workshop-description">Learn traditional techniques for creating natural dyes from local plants and minerals</p>
+                            <div class="workshop-meta">
+                                <span class="participants">25 participants</span>
+                                <span class="workshop-type">Hands-on</span>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary">Register</button>
+                    </div>
+
+                    <div class="workshop-card">
+                        <div class="workshop-date">
+                            <span class="day">22</span>
+                            <span class="month">MAR</span>
+                        </div>
+                        <div class="workshop-content">
+                            <h3 class="workshop-title">Sustainable Craft Materials Fair</h3>
+                            <p class="workshop-location">📍 Bangalore Craft Hub</p>
+                            <p class="workshop-description">Explore eco-friendly materials and connect with sustainable suppliers</p>
+                            <div class="workshop-meta">
+                                <span class="participants">150 participants</span>
+                                <span class="workshop-type">Fair</span>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary">Register</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Platform Analysis -->
+        <section class="analysis-section">
+            <div class="container">
+                <h2 class="section-title">Why BarterCraft Leads the Way</h2>
+                <div class="analysis-content">
+                    <div class="chart-container">
+                        <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/a2fa6ec3ce97a5ecf54f351d01dcfcd0/454ac77f-4616-4376-9deb-d4d0f2c63d0d/558a4173.png" alt="Platform Comparison Chart" class="analysis-chart">
+                    </div>
+                    <div class="analysis-text">
+                        <h3>Superior Platform Capabilities</h3>
+                        <p>BarterCraft outperforms traditional platforms and existing barter apps across all key metrics, offering unmatched community building, sustainability practices, and barter system integration.</p>
+                        <ul class="feature-list">
+                            <li>✅ Advanced barter matching algorithms</li>
+                            <li>✅ Strong community building tools</li>
+                            <li>✅ Comprehensive trust &amp; safety measures</li>
+                            <li>✅ Sustainable trading practices</li>
+                            <li>✅ Mobile-optimized experience</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section class="impact-section">
+            <div class="container">
+                <h2 class="section-title">Transforming Artisan Livelihoods</h2>
+                <div class="impact-content">
+                    <div class="chart-container">
+                        <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/a2fa6ec3ce97a5ecf54f351d01dcfcd0/03db8d2b-53bc-4d46-9f30-7fc68c11233e/aa3131f6.png" alt="Market Impact Analysis" class="analysis-chart">
+                    </div>
+                    <div class="impact-text">
+                        <h3>Addressing Key Challenges</h3>
+                        <p>Our platform directly tackles the major challenges faced by artisans, from high material costs to limited market access, creating sustainable solutions for long-term growth.</p>
+                        <div class="impact-stats">
+                            <div class="impact-stat">
+                                <h4>67%</h4>
+                                <p>Reduction in material costs</p>
+                            </div>
+                            <div class="impact-stat">
+                                <h4>3.2x</h4>
+                                <p>Increase in trading opportunities</p>
+                            </div>
+                            <div class="impact-stat">
+                                <h4>89%</h4>
+                                <p>Artisan satisfaction rate</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Registration Modal -->
+    <div class="modal" id="registration-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Join the BarterCraft Community</h2>
+                <button class="modal-close" id="close-modal">&times;</button>
+            </div>
+            <form class="registration-form" id="registration-form">
+                <div class="form-group">
+                    <label class="form-label" for="name">Full Name</label>
+                    <input type="text" class="form-control" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="email">Email</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="craft-specialization">Craft Specialization</label>
+                    <select class="form-control" id="craft-specialization" name="craft-specialization" required>
+                        <option value="">Select your craft</option>
+                        <option value="textile">Textile &amp; Fabric</option>
+                        <option value="woodworking">Woodworking</option>
+                        <option value="metalworking">Metalworking</option>
+                        <option value="pottery">Pottery &amp; Ceramics</option>
+                        <option value="jewelry">Jewelry Making</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="location">Location (City, State)</label>
+                    <input type="text" class="form-control" id="location" name="location" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="experience">Years of Experience</label>
+                    <select class="form-control" id="experience" name="experience">
+                        <option value="beginner">Beginner (0-2 years)</option>
+                        <option value="intermediate">Intermediate (3-5 years)</option>
+                        <option value="experienced">Experienced (6-10 years)</option>
+                        <option value="expert">Expert (10+ years)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full-width">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div class="modal" id="profile-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Your Profile</h2>
+                <button class="modal-close" id="close-profile-modal">&times;</button>
+            </div>
+            <div class="profile-content">
+                <div class="profile-avatar">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616c43f40cc?w=80&h=80&fit=crop&crop=face" alt="Profile" id="profile-image">
+                    <button class="btn btn--sm">Change Photo</button>
+                </div>
+                <div class="profile-info">
+                    <h3 id="profile-name">-</h3>
+                    <p id="profile-craft">-</p>
+                    <p id="profile-location">-</p>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <span class="stat-number" id="profile-trades">0</span>
+                            <span class="stat-label">Trades</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" id="profile-rating">5.0</span>
+                            <span class="stat-label">Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="profile-actions">
+                <button class="btn btn--primary">Post Material</button>
+                <button class="btn btn--secondary">View Trades</button>
+                <button class="btn btn--outline">Edit Profile</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BarterCraft</h3>
+                    <p>Empowering artisans through community-driven trading and sustainable craft practices.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#marketplace">Marketplace</a></li>
+                        <li><a href="#community">Communities</a></li>
+                        <li><a href="#workshops">Workshops</a></li>
+                        <li><a href="#safety">Safety Guidelines</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#help">Help Center</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">Twitter</a>
+                        <a href="#" target="_blank">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BarterCraft. All rights reserved. Made with ❤️ for the artisan community.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
